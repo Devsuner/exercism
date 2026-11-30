@@ -1,0 +1,25 @@
+// Please define the expected_minutes_in_oven function
+pub fn expected_minutes_in_oven() -> Int {
+  40
+}
+
+// Please define the remaining_minutes_in_oven function
+pub fn remaining_minutes_in_oven(num: Int) -> Int {
+  let all = expected_minutes_in_oven()
+  all - num
+}
+
+// Please define the preparation_time_in_minutes function
+pub fn preparation_time_in_minutes(cell: Int) -> Int {
+  cell * 2
+}
+
+// Please define the total_time_in_minutes function
+pub fn total_time_in_minutes(cell: Int, already: Int) -> Int {
+  preparation_time_in_minutes(cell) + already
+}
+
+// Please define the alarm function
+pub fn alarm() -> String {
+  "Ding!"
+}
